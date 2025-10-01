@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <!-- Biblioteca de ícones -->
+  <title>Site de evento</title>
+</head>
+
+<body>
+  <!-- CABEÇALHO -->
+  <header>
+    <img src="imagens/logo_.png" alt="logo" width="130px">
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="#sobre-evento">Sobre o Evento</a>
+      <a href="#eventos-passados">Eventos Passados</a>
+      <a href="#programacao">Programação</a>
+      <a href="#organizacao">Contato</a>
+    </nav>
+  </header>
+
+  <!-- SEÇÃO PRINCIPAL -->
+  <section class="hero">
+    <div class="hero-text">
+      <span class="data-evento">22/12 Dez.<br>
+        Local: Multicenter Sebrae
+      </span><br>
+      <h1>
+        <span id="text_princip">TechWeek 2025-<br></span>
+        Inovação, Conexão<br>
+        e o Futuro Digital
+      </h1>
+      <h3>
+        O maior encontro de tecnologia,<br>
+        tendencias e transformacao digital
+      </h3>
+      <a href="#compra-ingresso" class="btn">Inscreva-se</a>
+    </div>
+    <div class="hero-img">
+      <!-- Blobs como fundo da imagem -->
+      <div class="blob">
+        <!-- SVG do blob 1 -->
+        <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+          width="100%" id="blobSvg">
+          <defs>
+            <linearGradient id="gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" style="stop-color: #0d4497;"></stop>
+              <stop offset="100%" style="stop-color: #e055ed;"></stop>
+            </linearGradient>
+          </defs>
+          <path fill="url(#gradient)">
+            <animate attributeName='d' repeatCount='indefinite' dur='12000ms'
+              values='M457,317.5Q460,385,404,424.5Q348,464,283,467.5Q218,471,158.5,447.5Q99,424,74,366.5Q49,309,30,244.5Q11,180,52.5,125Q94,70,155,41Q216,12,275.5,38.5Q335,65,388.5,96Q442,127,448,188.5Q454,250,457,317.5Z;
+
+                      M435.5,304.5Q420,359,386.5,418Q353,477,284,485.5Q215,494,151.5,465.5Q88,437,65,374Q42,311,48,251.5Q54,192,79.5,137.5Q105,83,162,57.5Q219,32,279.5,42Q340,52,388,91.5Q436,131,443.5,190.5Q451,250,435.5,304.5Z;
+
+                      M459.5,309.5Q436,369,393,418.5Q350,468,282.5,480Q215,492,163,451Q111,410,61,365Q11,320,26.5,254.5Q42,189,79,142Q116,95,166,54Q216,13,281,27Q346,41,403,78Q460,115,471.5,182.5Q483,250,459.5,309.5Z;
+
+                      M440,304.5Q420,359,381,405.5Q342,452,281,454Q220,456,161.5,438Q103,420,62.5,368.5Q22,317,17,248.5Q12,180,57,129.5Q102,79,160,54.5Q218,30,279.5,40Q341,50,394,87Q447,124,453.5,187Q460,250,440,304.5Z;
+
+                      M457,317.5Q460,385,404,424.5Q348,464,283,467.5Q218,471,158.5,447.5Q99,424,74,366.5Q49,309,30,244.5Q11,180,52.5,125Q94,70,155,41Q216,12,275.5,38.5Q335,65,388.5,96Q442,127,448,188.5Q454,250,457,317.5Z;'>
+            </animate>
+          </path>
+        </svg>
+      </div>
+      <div class="blob">
+        <!-- SVG do blob 2 -->
+        <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+          width="100%" id="blobSvg">
+          <defs>
+            <linearGradient id="gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" style="stop-color: #0d4497;"></stop>
+              <stop offset="100%" style="stop-color: #e055ed;"></stop>
+            </linearGradient>
+          </defs>
+          <path fill="url(#gradient)">
+            <animate attributeName='d' repeatCount='indefinite' dur='12000ms'
+              values='M457,317.5Q460,385,404,424.5Q348,464,283,467.5Q218,471,158.5,447.5Q99,424,74,366.5Q49,309,30,244.5Q11,180,52.5,125Q94,70,155,41Q216,12,275.5,38.5Q335,65,388.5,96Q442,127,448,188.5Q454,250,457,317.5Z;
+
+                      M435.5,304.5Q420,359,386.5,418Q353,477,284,485.5Q215,494,151.5,465.5Q88,437,65,374Q42,311,48,251.5Q54,192,79.5,137.5Q105,83,162,57.5Q219,32,279.5,42Q340,52,388,91.5Q436,131,443.5,190.5Q451,250,435.5,304.5Z;
+
+                      M459.5,309.5Q436,369,393,418.5Q350,468,282.5,480Q215,492,163,451Q111,410,61,365Q11,320,26.5,254.5Q42,189,79,142Q116,95,166,54Q216,13,281,27Q346,41,403,78Q460,115,471.5,182.5Q483,250,459.5,309.5Z;
+
+                      M440,304.5Q420,359,381,405.5Q342,452,281,454Q220,456,161.5,438Q103,420,62.5,368.5Q22,317,17,248.5Q12,180,57,129.5Q102,79,160,54.5Q218,30,279.5,40Q341,50,394,87Q447,124,453.5,187Q460,250,440,304.5Z;
+
+                      M457,317.5Q460,385,404,424.5Q348,464,283,467.5Q218,471,158.5,447.5Q99,424,74,366.5Q49,309,30,244.5Q11,180,52.5,125Q94,70,155,41Q216,12,275.5,38.5Q335,65,388.5,96Q442,127,448,188.5Q454,250,457,317.5Z;'>
+            </animate>
+          </path>
+        </svg>
+      </div>
+      <img src="imagens/caravr.png" alt="Foto">
+    </div>
+  </section>
+
+  <!-- SOBRE O EVENTO -->
+  <section class="sobre-evento">
+    <h2 id="sobre-evento">Sobre o Evento</h2>
+    <p>
+      O TechWeek 2025 é o maior encontro de inovação, tecnologia e futuro digital da região, reunindo mentes brilhantes
+      e apaixonadas por transformar o mundo através da tecnologia. Durante uma semana intensa, estudantes,
+      profissionais, empreendedores e entusiastas terão a oportunidade de mergulhar nas tendências que estão moldando o
+      presente e definindo o futuro.<br>
+      Prepare-se para explorar temas como Inteligência Artificial, Realidade Virtual e Aumentada, Internet das Coisas,
+      Segurança Digital, Desenvolvimento Web, Cloud Computing e muito mais. Além disso, o evento abre espaço para
+      startups apresentarem suas soluções inovadoras, criando uma vitrine para novas ideias e negócios disruptivos.<br>
+      A programação conta com palestras inspiradoras de especialistas renomados, workshops práticos que oferecem
+      experiência real com ferramentas de última geração e exposições interativas que vão despertar sua criatividade e
+      expandir seus horizontes.<br>
+      Mais do que aprender, o TechWeek 2025 é um ambiente para conexões. Aqui, você vai poder trocar experiências com
+      profissionais do mercado, empresas de tecnologia, pesquisadores e entusiastas, criando uma rede de contatos que
+      pode abrir portas para novas oportunidades e colaborações.<br>
+      Seja você um desenvolvedor em busca de novos desafios, um empreendedor com ideias ousadas ou simplesmente alguém
+      curioso sobre o impacto da tecnologia no mundo, o TechWeek 2025 é o lugar certo para estar.
+    </p>
+  </section>
+
+  <!-- CARROSSEL DE EVENTOS PASSADOS -->
+  <section class="eventos-passados">
+    <h2 id="eventos-passados">Eventos Passados</h2>
+    <div class="carousel-container">
+      <button class="carousel-btn prev" onclick="plusSlides(-1)">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <div class="carousel-slide">
+        <div class="slideshow fade">
+          <img src="imagens/evento1.png" alt="Veneza">
+          <div class="legenda">Veneza</div>
+        </div>
+        <div class="slideshow fade">
+          <img src="imagens/evento2.jpg" alt="Xangai">
+          <div class="legenda">Xangai</div>
+        </div>
+        <div class="slideshow fade">
+          <img src="imagens/evento4.jpg" alt="Tokyo">
+          <div class="legenda">Tokyo</div>
+        </div>
+      </div>
+      <button class="carousel-btn next" onclick="plusSlides(1)">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+    <div class="paginacao">
+      <span class="dot" onclick="currentSlide(1)"></span>
+      <span class="dot" onclick="currentSlide(2)"></span>
+      <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
+  </section>
+  <!-- PROGRAMAÇÃO DO EVENTO -->
+  <section class="programacao">
+    <h2 id="programacao">Programação</h2>
+    <div class="cards-programacao">
+      <div class="card-dia">
+        <span class="dia-numero">Dia 1</span>
+        <h3>22/12 - Inovação & Abertura</h3>
+        <ul>
+          <li>09:00 - Credenciamento</li>
+          <li>10:00 - Palestra: O Futuro da Tecnologia</li>
+          <li>14:00 - Workshop: IA na Prática</li>
+          <li>17:00 - Networking</li>
+        </ul>
+      </div>
+      <div class="card-dia">
+        <span class="dia-numero">Dia 2</span>
+        <h3>23/12 - Conexão & Tendências</h3>
+        <ul>
+          <li>09:30 - Mesa Redonda: Startups</li>
+          <li>11:00 - Painel: Segurança Digital</li>
+          <li>15:00 - Oficina: Desenvolvimento Web</li>
+          <li>18:00 - Happy Hour</li>
+        </ul>
+      </div>
+      <div class="card-dia">
+        <span class="dia-numero">Dia 3</span>
+        <h3>24/12 - Futuro Digital & Encerramento</h3>
+        <ul>
+          <li>10:00 - Palestra: Carreiras Tech</li>
+          <li>13:00 - Hackathon Final</li>
+          <li>16:00 - Premiação</li>
+          <li>17:00 - Encerramento</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- GARANTA SEU INGRESSO -->
+
+  <section class="compra-ingresso">
+    <h2>Garanta seu Ingresso</h2>
+    <form class="form-ingresso" onsubmit="event.preventDefault(); alert('Compra simulada com sucesso!');">
+      <div class="form-group">
+        <label for="nome">Nome completo</label>
+        <input type="text" id="nome" name="nome" required placeholder="Seu nome">
+      </div>
+      <div class="form-group">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" required placeholder="seu@email.com">
+      </div>
+      <div class="form-group">
+        <label for="tipo">Tipo de ingresso</label>
+        <select id="tipo" name="tipo" required>
+          <option value="">Selecione</option>
+          <option value="comum">Comum - R$ 50,00</option>
+          <option value="vip">VIP - R$ 120,00</option>
+          <option value="estudante">Estudante - R$ 30,00</option>
+        </select>
+      </div>
+      <button type="submit" class="btn-comprar">Comprar</button>
+    </form>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="footer-organizacao">
+      <h3 id="organizacao">Organização</h3>
+      <div class="footer-logos">
+        <img src="imagens/ufma-logo.png" alt="Logo 1">
+        <img src="imagens/samsung_logo.png" alt="Logo 2">
+        <img src="imagens/Microsoft-Logo.png" alt="Logo 3">
+        <img src="imagens/petcom_logo.png" alt="Logo 4">
+      </div>
+    </div>
+    <div class="footer-contato">
+      <h4>Contato</h4>
+      <p class="contato-info">
+        <i class="fas fa-envelope"></i> ligapramim@evento.com.br<br>
+        <i class="fas fa-phone"></i> (11) 8002 8922<br>
+        <i class="fab fa-instagram"></i> @evento_oficial_confia
+      </p>
+    </div>
+  </footer>
+
+
+
+
+
+
+  <!-- SCRIPTS -->
+  <script type="text/javascript">
+    let slides = document.querySelectorAll('.slideshow');
+    let dots = document.querySelectorAll('.dot');
+    let slideIndex = 1;
+    let timeoutID;
+    const showSlides = (n) => {
+      let i;
+      if (n > slides.length) {
+        slideIndex = 1;
+      }
+      if (n < 1) {
+        slideIndex = slides.length;
+      }
+      for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      for (i = 0; i < slides.length; i++) {
+        dots[i].setAttribute('class', 'dot');
+      }
+      slides[slideIndex - 1].style.display = 'block';
+      dots[slideIndex - 1].setAttribute('class', 'dot ativo');
+      clearTimeout(timeoutID);
+      timeoutID = setTimeout(autoSlides, 4000);
+    };
+    const plusSlides = (n) => {
+      showSlides(slideIndex += n);
+    };
+    const currentSlide = (n) => {
+      showSlides(slideIndex = n);
+    };
+    function autoSlides() {
+      let i;
+      for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      slideIndex++;
+      if (slideIndex > slides.length) {
+        slideIndex = 1;
+      }
+      for (i = 0; i < slides.length; i++) {
+        dots[i].setAttribute('class', 'dot');
+      }
+      slides[slideIndex - 1].style.display = "block";
+      dots[slideIndex - 1].setAttribute('class', 'dot ativo');
+      timeoutID = setTimeout(autoSlides, 4000);
+    }
+    autoSlides();
+  </script>
+</body>
+
+</html>
